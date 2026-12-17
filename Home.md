@@ -6,7 +6,7 @@ t-NES is an **NES emulator for the LilyGO T-Deck** and **T-Deck Plus**, based on
 the built-in keyboard is the gamepad, games are `.nes` files on the SD card, and the sound comes out of the
 built-in speaker.
 
-<img src="images/gamelist.png" alt="Game list" width="320"> <img src="images/menu.png" alt="Game menu" width="320">
+<img src="images/game.png" alt="Super Mario Bros. 3 on the T-Deck" width="320"> <img src="images/gamelist.png" alt="Game list" width="320">
 
 > **Keyboard firmware required:** the keyboard works as a gamepad only with the
 > [T-Keyboard firmware](https://github.com/steitec/t-keyboard) on the keyboard controller. See [[Keyboard firmware|Keyboard-firmware]].

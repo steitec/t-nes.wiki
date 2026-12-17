@@ -30,6 +30,8 @@ The battery voltage is shown at the top right.
 
 Alt + Backspace always opens the menu, whatever the key mapping.
 
+<img src="images/game.png" alt="Super Mario Bros. 3" width="320">
+
 ## Game menu
 
 <img src="images/menu.png" alt="Game menu" width="320">
