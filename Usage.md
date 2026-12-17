@@ -1,0 +1,69 @@
+# Usage
+
+The screens of t-NES are in German.
+
+## Game list
+
+After start t-NES shows the game list: **Einstellungen** (settings) at the top, then the games.
+
+<img src="images/gamelist.png" alt="Game list" width="320">
+
+| Input | Effect |
+|---|---|
+| Trackball up/down, or W / S | select |
+| Trackball left/right, or A / D | page (long lists) |
+| Click or Enter | start the game / open the settings |
+| Backspace | back to T-Boot (under T-Boot) |
+
+The battery voltage is shown at the top right.
+
+## Controls in the game
+
+| NES | T-Deck (default) |
+|---|---|
+| D-pad | W A S D |
+| B | K |
+| A | L |
+| Start | Enter |
+| Select | right Shift |
+| **Menu** | **trackball click** or **Alt + Backspace** |
+
+Alt + Backspace always opens the menu, whatever the key mapping.
+
+## Game menu
+
+<img src="images/menu.png" alt="Game menu" width="320">
+
+| Item | Effect |
+|---|---|
+| Weiter | continue |
+| Spielstand speichern | save state into one of 4 slots (see [[Saves and save states|Saves]]) |
+| Spielstand laden | load a save state |
+| Lautstärke | volume 0–10 (left/right) |
+| Tastenbelegung | key mapping (below) |
+| Reset | the console's reset button |
+| Spieleliste | back to the game list |
+| Ausschalten | power off; a trackball click switches on again |
+| Zurück zu T-Boot | back to T-Boot (only under T-Boot) |
+
+The game pauses while the menu is open; keys held when it closes stay silent until pressed again.
+
+## Key mapping
+
+*Einstellungen → Tastenbelegung* (or in the game menu): choose a NES button, then press the new key. A click
+cancels. A key can only have one function: taking it for another button removes it from the old one (shown as
+"—"). *Standard wiederherstellen* restores the defaults. The mapping applies to all games.
+
+## Settings
+
+| Setting | |
+|---|---|
+| Tastenbelegung | key mapping |
+| Lautstärke | volume |
+| Schlafen nach | sleep after off/1/5/10 min (standalone only; under T-Boot, T-Boot's setting applies) |
+| Tastaturlicht | keyboard light (standalone only; under T-Boot, T-Boot's setting applies) |
+
+## Sleep
+
+Without input for the sleep time, t-NES writes the battery save, the display and keyboard light go off, and the
+game pauses. A trackball click wakes it; the game continues where it stopped.
