@@ -4,9 +4,13 @@
 
 1. Install [T-Boot](https://github.com/steitec/t-boot) from the browser: **[T-Boot web flasher](https://steitec.github.io/t-boot/)**
    (Chrome/Edge, T-Deck connected over USB).
-2. Download `t-nes-vX.Y.Z-app.bin` from the [latest release](https://github.com/steitec/t-nes/releases/latest).
-3. Copy it to the SD card, start T-Boot and install it: **SD** → choose the file → choose a slot.
+2. Start T-Boot and connect to WiFi.
+3. Open the **Catalog**. t-NES is listed under **Tools** as *t-NES (NES Emulator)*. Install it into a free slot.
+   Updates appear in the catalog too.
 4. Put your games into `/nes/` on the SD card (see [[Games]]) and start t-NES from T-Boot.
+
+Without WiFi: download `t-nes-vX.Y.Z-app.bin` from the [latest release](https://github.com/steitec/t-nes/releases/latest),
+copy it to the SD card and install it in T-Boot: **SD** → choose the file → choose a slot.
 
 Settings of t-NES live in the slot's own storage: T-Boot's *clear data* for the slot resets them.
 
