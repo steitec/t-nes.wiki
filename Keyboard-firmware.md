@@ -12,16 +12,16 @@ playing.
 
 t-NES asks the keyboard controller for its firmware version. If it is not the T-Keyboard firmware, it shows:
 
-> Alte/nicht kompatible Tastatur-Firmware erkannt.
-> Für t-NES wird die T-Keyboard-Firmware benötigt: github.com/steitec/t-keyboard
+> Old or incompatible keyboard firmware found.
+> t-NES needs the T-Keyboard firmware: github.com/steitec/t-keyboard
 
 plus what was found:
 
 | Found | What happens |
 |---|---|
-| Original firmware (raw mode, newer LilyGO firmware) | keys are polled; holding works, but less reliably |
-| Original firmware (characters only) | every key counts as held for 50 ms: games are not really playable |
-| no keyboard | only the trackball works (menus) |
+| *Found: original firmware (raw mode)* (newer LilyGO firmware) | keys are polled; holding works, but less reliably |
+| *Found: original firmware (characters only)* | every key counts as held for 50 ms: games are not really playable |
+| *Found: no keyboard* | only the trackball works (menus) |
 
 Click or Enter continues to the game list.
 

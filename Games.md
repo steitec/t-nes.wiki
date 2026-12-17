@@ -19,7 +19,7 @@ over USB: [[USB tools|USB-Tools]]. The list updates by itself after an upload.
 ## Supported mappers
 
 0–5, 7–11, 15, 16, 18, 19, 24, 32–34, 40–42, 46, 50, 64–66, 70, 73, 75, 78, 79, 85, 87, 93, 94, 99, 160, 229, 231.
-A game with another mapper shows *Spiel konnte nicht geladen werden*. Some mappers in nofrendo are incomplete, so a
+A game with another mapper shows *Cannot load the game (file or mapper)*. Some mappers in nofrendo are incomplete, so a
 game can start but show errors.
 
 ## Limits

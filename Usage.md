@@ -1,10 +1,8 @@
 # Usage
 
-The screens of t-NES are in German.
-
 ## Game list
 
-After start t-NES shows the game list: **Einstellungen** (settings) at the top, then the games.
+After start t-NES shows the game list: **Settings** at the top, then the games.
 
 <img src="images/gamelist.png" alt="Game list" width="320">
 
@@ -30,7 +28,7 @@ The battery voltage is shown at the top right.
 
 Alt + Backspace always opens the menu, whatever the key mapping.
 
-<img src="images/game.png" alt="Super Mario Bros. 3" width="320">
+<img src="images/game.png" alt="Super Mario Bros. 3" width="320"> <img src="images/worldmap.png" alt="Super Mario Bros. 3 world map" width="320">
 
 ## Game menu
 
@@ -38,32 +36,36 @@ Alt + Backspace always opens the menu, whatever the key mapping.
 
 | Item | Effect |
 |---|---|
-| Weiter | continue |
-| Spielstand speichern | save state into one of 4 slots (see [[Saves and save states|Saves]]) |
-| Spielstand laden | load a save state |
-| Lautstärke | volume 0–10 (left/right) |
-| Tastenbelegung | key mapping (below) |
+| Continue | back to the game |
+| Save state | save the state into one of 4 slots (see [[Saves and save states|Saves]]) |
+| Load state | load a save state |
+| Volume | 0–10 (left/right) |
+| Key mapping | see below |
 | Reset | the console's reset button |
-| Spieleliste | back to the game list |
-| Ausschalten | power off; a trackball click switches on again |
-| Zurück zu T-Boot | back to T-Boot (only under T-Boot) |
+| Game list | back to the game list |
+| Power off | power off; a trackball click switches on again |
+| Back to T-Boot | back to T-Boot (only under T-Boot) |
 
 The game pauses while the menu is open; keys held when it closes stay silent until pressed again.
 
 ## Key mapping
 
-*Einstellungen → Tastenbelegung* (or in the game menu): choose a NES button, then press the new key. A click
+*Settings → Key mapping* (or in the game menu): choose a NES button, then press the new key. A click
 cancels. A key can only have one function: taking it for another button removes it from the old one (shown as
-"—"). *Standard wiederherstellen* restores the defaults. The mapping applies to all games.
+"-"). *Restore defaults* restores the defaults. The mapping applies to all games.
+
+<img src="images/keys.png" alt="Key mapping" width="320">
 
 ## Settings
 
+<img src="images/settings.png" alt="Settings" width="320">
+
 | Setting | |
 |---|---|
-| Tastenbelegung | key mapping |
-| Lautstärke | volume |
-| Schlafen nach | sleep after off/1/5/10 min (standalone only; under T-Boot, T-Boot's setting applies) |
-| Tastaturlicht | keyboard light (standalone only; under T-Boot, T-Boot's setting applies) |
+| Key mapping | see above |
+| Volume | 0–10 |
+| Sleep after | off/1/5/10 min (standalone only; under T-Boot, T-Boot's setting applies) |
+| Keyboard light | off/low/medium/high (standalone only; under T-Boot, T-Boot's setting applies) |
 
 ## Sleep
 
