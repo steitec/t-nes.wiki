@@ -28,7 +28,7 @@ Installing with T-Boot is recommended. Without it, the **[t-NES web flasher](htt
 (Chrome/Edge, T-Deck connected over USB) installs t-NES on its own. **This replaces T-Boot and the firmwares in its slots.**
 To go back, use the [T-Boot web flasher](https://steitec.github.io/t-boot/).
 
-From the source, `pio run -e tdeck -t upload` from the source writes bootloader, partition table and app. **This replaces T-Boot
+From the source, `pio run -e tdeck -t upload` writes bootloader, partition table and app. **This replaces T-Boot
 and all its slots.**
 
 ## Build from source
