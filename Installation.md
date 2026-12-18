@@ -3,7 +3,7 @@
 ## With T-Boot (recommended)
 
 1. Install [T-Boot](https://github.com/steitec/t-boot) from the browser: **[T-Boot web flasher](https://steitec.github.io/t-boot/)**
-   (Chrome/Edge, T-Deck connected over USB).
+   (Chrome, Edge or Firefox 151+, T-Deck connected over USB).
 2. Start T-Boot and connect to WiFi.
 3. Open the **Catalog**. t-NES is listed under **Tools** as *t-NES (NES Emulator)*. Install it into a free slot.
    Updates appear in the catalog too.
@@ -25,7 +25,7 @@ After writing, the T-Deck restarts into T-Boot; start the slot there.
 ## Standalone (without T-Boot)
 
 Installing with T-Boot is recommended. Without it, the **[t-NES web flasher](https://steitec.github.io/t-nes/)**
-(Chrome/Edge, T-Deck connected over USB) installs t-NES on its own. **This replaces T-Boot and the firmwares in its slots.**
+(Chrome, Edge or Firefox 151+, T-Deck connected over USB) installs t-NES on its own. **This replaces T-Boot and the firmwares in its slots.**
 To go back, use the [T-Boot web flasher](https://steitec.github.io/t-boot/).
 
 From the source, `pio run -e tdeck -t upload` writes bootloader, partition table and app. **This replaces T-Boot
