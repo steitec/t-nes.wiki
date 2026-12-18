@@ -24,8 +24,12 @@ After writing, the T-Deck restarts into T-Boot; start the slot there.
 
 ## Standalone (without T-Boot)
 
-`pio run -e tdeck -t upload` from the source writes bootloader, partition table and app. **This replaces T-Boot
-and all its slots.** Standalone mode is untested on hardware so far.
+Installing with T-Boot is recommended. Without it, the **[t-NES web flasher](https://steitec.github.io/t-nes/)**
+(Chrome/Edge, T-Deck connected over USB) installs t-NES on its own. **This replaces T-Boot and the firmwares in its slots.**
+To go back, use the [T-Boot web flasher](https://steitec.github.io/t-boot/).
+
+From the source, `pio run -e tdeck -t upload` from the source writes bootloader, partition table and app. **This replaces T-Boot
+and all its slots.**
 
 ## Build from source
 
