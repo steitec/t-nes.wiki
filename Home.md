@@ -21,6 +21,7 @@ built-in speaker.
 ## Features
 
 - **NES picture 1:1** (256×240) in the middle of the 320×240 display, **sound** through the speaker.
+- **Up to 60 frames per second** (*Settings → Display: fast*; default: safe, about 30).
 - **Keyboard as gamepad:** several keys held at once; keys can be remapped.
 - **Games from the SD card:** `.nes` files in `/nes/`, game list sorted by name.
 - **Battery saves** (Zelda, …) and **4 save states per game** with date and time.

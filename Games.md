@@ -26,4 +26,5 @@ game can start but show errors.
 
 - NTSC timing only: PAL versions run too fast. Prefer (USA) versions.
 - No Famicom Disk System (`.fds`).
-- The display shows about 30 frames per second; the game itself and the sound run at full speed.
+- The display shows about 30 frames per second by default, 60 with *Settings → Display: fast* (see [[Usage]]); the game
+  itself and the sound always run at full speed.

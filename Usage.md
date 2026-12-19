@@ -64,8 +64,20 @@ cancels. A key can only have one function: taking it for another button removes 
 |---|---|
 | Key mapping | see above |
 | Volume | 0–10 |
+| Display | safe (30 fps, default) or fast (60 fps), see below |
 | Sleep after | off/1/5/10 min (standalone only; under T-Boot, T-Boot's setting applies) |
 | Keyboard light | off/low/medium/high (standalone only; under T-Boot, T-Boot's setting applies) |
+
+### Display: safe or fast
+
+Game speed and sound are always full speed; the setting only changes how many frames the display shows.
+
+- **safe** (default): about 30 of the 60 frames per second. The display runs within its specification (40 MHz).
+- **fast**: all 60 frames per second. The display runs above its specification (80 MHz), which not every T-Deck may
+  manage.
+
+If games show wrong colours, pixel errors or shifted lines with *fast*, set it back to *safe*. The menus are always
+drawn at the safe speed.
 
 ## Sleep
 

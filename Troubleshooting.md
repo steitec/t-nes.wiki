@@ -16,6 +16,12 @@ The file is damaged or uses a mapper nofrendo does not support (see [[Games]]).
 **A game shows wrong graphics or hangs**
 Not every game runs with nofrendo. Try another version (USA) of the game.
 
+**Wrong colours, pixel errors or shifted lines in games, but the menus look fine**
+Set *Settings → Display* to *safe*: not every display manages the *fast* setting (see [[Usage]]).
+
+**The picture is not smooth**
+Set *Settings → Display* to *fast* for 60 frames per second.
+
 **The game runs too fast**
 It is probably a PAL version; t-NES runs every game at NTSC speed.
 
